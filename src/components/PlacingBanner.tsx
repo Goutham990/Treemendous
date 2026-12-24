@@ -15,14 +15,6 @@ export function PlacingBanner({ visible, shapeLabel, onShare }: PlacingBannerPro
         <button type="button" className="cta" id="placed" onClick={onShare}>
           Share it
         </button>
-        <a
-          className="coffee"
-          href="https://buymeacoffee.com/samritha"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i>☕</i> Buy me a coffee
-        </a>
       </div>
     </div>
   );

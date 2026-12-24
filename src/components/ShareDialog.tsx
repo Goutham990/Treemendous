@@ -104,14 +104,6 @@ export function ShareDialog({
           Save picture
         </button>
       </div>
-      <a
-        className="coffee"
-        href="https://buymeacoffee.com/samritha"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <i>☕</i> Buy me a coffee
-      </a>
     </dialog>
   );
 }
